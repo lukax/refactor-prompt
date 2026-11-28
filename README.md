@@ -35,3 +35,13 @@ claude "$(cat ~/repos/refactor-prompt/architecture-refactor.md)"
 ```
 
 Already in a Claude Code session? Paste the contents of [architecture-refactor.md](architecture-refactor.md) directly into the session. No `CLAUDE.md` change is needed; the instructions apply only to this conversation.
+
+## Codex CLI
+
+From the repository you want to refactor, start Codex in a new Git worktree with the prompt as its opening message:
+
+```sh
+codex --worktree "$(cat ~/repos/refactor-prompt/architecture-refactor.md)"
+```
+
+If Codex is already open in the target repository, paste the contents of [architecture-refactor.md](architecture-refactor.md) into the session. No `AGENTS.md` change is needed.

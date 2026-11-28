@@ -45,3 +45,7 @@ codex --worktree "$(cat ~/repos/refactor-prompt/architecture.md)"
 ```
 
 If Codex is already open in the target repository, paste the contents of [architecture.md](architecture.md) into the session. No `AGENTS.md` change is needed.
+
+## Contributing
+
+Use [Conventional Commits](conventional-commits.md) for changes to this repository.
